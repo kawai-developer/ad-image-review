@@ -1,4 +1,4 @@
 interface:
   display_name: "広告画像レビュー"
-  short_description: "広告画像を多角的に採点し、改善の優先順位を具体的に提案する"
-  default_prompt: "Use $ad-image-review to evaluate this ad image and propose prioritized improvements."
+  short_description: "広告画像の見た目を採点し、視覚改善を具体的に提案する"
+  default_prompt: "Use $ad-image-review to evaluate the visual design of this ad image."
