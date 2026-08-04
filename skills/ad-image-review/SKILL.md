@@ -21,6 +21,12 @@ description: "静止画広告、バナー、SNS画像、サムネイルの見た
 - 評価時は必ず`references/advertising-review-checklist.md`を読む。ここが確認項目の正本。
 - 100点採点と納品判定には`references/scorecard.md`を使う。
 
+## Shared Data
+
+- KAWAI環境の共有用データは`/Users/kawai/.codex/skills/_shared/`にある。
+- このskillは通常、共有用データを読まない。依頼で共通のブランド・制作ルールが必要な時だけ、該当fileを読む。
+- このGitリポジトリには共有用データを含めない。
+
 ## Procedure
 
 1. 画像を実寸で確認し、文字、境界、余白、見切れ、装飾、整列を目視する。
