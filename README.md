@@ -1,5 +1,9 @@
 # Ad Image Review
 
+## URL
+
+- Git: https://github.com/kawai-developer/ad-image-review
+
 静止画広告、SNS画像、バナー、サムネイルの見た目を100点満点で評価し、優先順位付きの視覚改善案を返すCodex / Claude Code互換skill。
 
 ## 評価内容
